@@ -1,5 +1,6 @@
 window.PORTFOLIO = {
   name: "Nishtha Shah",
+  nickname: "Nishtha",
   role: "Software Engineer · 2x Google intern",
   tagline: "I make complex systems feel delightfully simple — with thoughtful software, cloud tech, and a robust AI.",
   location: "Pune, India",
